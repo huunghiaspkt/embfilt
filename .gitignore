@@ -1,0 +1,22 @@
+# Test infrastructure
+tests/
+
+# Reference documents
+*.pdf
+*.txt
+!README.md
+!LICENSE
+
+# Build artifacts
+*.o
+*.dylib
+*.so
+*.a
+*.out
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
